@@ -699,6 +699,7 @@ Source file: [`categories/calibration-research.md`](categories/calibration-resea
 - [VideoJev](https://github.com/MCG-NJU/VideoJev) - Video understanding: Jev-inspired System One models directly score temporal membership and answer options for multiple questions over one shared video prefix, returning intervals and choices without generating text.
 
 - [Phocinae Largha 150M](https://github.com/Phocinae/Phocinae-Largha-150M-v1) - Open model: a 144.3M-parameter bilingual (English/Chinese) typed decision model on mmBERT-small that answers `Choice`, `Score` and `Noul` questions with calibrated probabilities in one forward pass so callers gate or escalate on the returned numbers; runs locally, 21.0 ms p50 per decision on an RTX 5090, with Apache-2.0 weights.
+- [decision-cascade](https://github.com/slavabars/decision-cascade) - Local engine: a self-hosted Python server for typed Noul, Choice and Score decisions behind `/v1/systemone`, with a cheap→strong cascade, temperature calibration, ECE/Brier tooling and an MCP server; Jev-inspired, not affiliated with TypeSafe.
 
 ### Infra / SDKs / Integrations
 
